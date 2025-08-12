@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>88-Shop — Upload</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="index.html" class="brand"><div class="logo">88<span class="dot">-</span>Shop</div></a>
+      <nav class="nav">
+        <a href="index.html" class="nav-link">Shop</a>
+        <a href="upload.html" class="nav-link">Upload</a>
+        <a href="edit.html" class="nav-link">Manage</a>
+      </nav>
+      <div class="header-actions">
+        <a class="cart" href="#">Cart <span id="cartCount2">0</span></a>
+        <button id="hamb2" class="hamburger">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="site slim">
+    <h2>Upload Product</h2>
+
+    <form id="uploadForm" class="panel">
+      <label>Title <input name="title" required /></label>
+      <label>Price <input name="price" type="number" required /></label>
+      <label>Category <input name="category" /></label>
+      <label>Description <textarea name="description" rows="4"></textarea></label>
+      <label>Image URL <input name="thumbnail" placeholder="https://..." /></label>
+
+      <div class="form-row">
+        <button class="btn">Upload (POST)</button>
+        <a class="btn ghost" href="index.html">Back to Shop</a>
+      </div>
+    </form>
+  </main>
+
+  <div id="toast" class="toast" aria-live="polite"></div>
+  <script src="js/script.js"></script>
+  <script>window.addEventListener('load', ()=>app.initUpload());</script>
+</body>
+</html>
